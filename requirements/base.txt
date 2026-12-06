@@ -29,7 +29,7 @@ Flask-Caching>=2.5.1,<3.0
 Flask-Mail>=0.10,<1.0
 Flask-SocketIO>=5.7.2,<6.0
 Flask-Cors>=6.0.5,<7.0
-redis>=8.1.0,<9.0
+redis>=8.2.0,<9.0
 
 # API layer
 marshmallow>=4.4.0,<5.0
