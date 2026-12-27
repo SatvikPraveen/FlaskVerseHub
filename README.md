@@ -212,3 +212,7 @@ If you use FlaskVerseHub in teaching or research, please cite it (see [`CITATION
 ## License
 
 Released under the [MIT License](LICENSE). Copyright © 2025–2026 Satvik Praveen.
+
+---
+
+If this was useful, a star helps others find it.
